@@ -8,7 +8,7 @@ Hi, my name is Florian Andersen and I am a PhD student and researcher at Science
 
 I study careers, organizations, and labor markets. Specifically, I want to know how and why people move between jobs, occupations, and employers, how firms fill the vacancies they leave behind, and how these moves aggregate into the segregation, integration, and diversity of occupations and workplaces. I mostly look at Germany, but compare across European countries.
 
-I have extensive experience working with linked employer-employee administrative data, survey data, and digital trace data. I use a wide variety of methods, from statistical network models to qualitative historical analysis.
+I have extensive experience working with linked employer-employee administrative data, survey data, and digital trace data. I have used a wide variety of methods, from statistical models to qualitative historical analysis.
 
 I love diving into the complexity of social systems and solving tough problems.
 
