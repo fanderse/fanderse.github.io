@@ -17,7 +17,7 @@ After finishing my M.A. Sociology with distinction in 2020, I took a four-year "
 
 My way back to academia was anything but straight, but I like to think that is part of my toolkit as a sociologist: I have experienced "the labor market" from inside and outside, and now I study it with data.
 
-Besides work, I DJ and produce my own music, climb, spend as much time outdoors as I can, and try to keep the environmental impact of my lifestyle as minimal as possible. My latest thing is to bike from Paris to French coasts.
+Besides work, I climb, spend as much time outdoors as I can, and try to keep the environmental impact of my lifestyle as minimal as possible. My latest thing is to bike from Paris to French coasts.
 
 ### Reach Out
 
